@@ -5,7 +5,21 @@
             "name": "Pchelka",
             "surname": "Uvazayu",
             "photo_url": "URLKA",
-            "balance": "100000"
+            "balance": "200"
+        },
+        {
+            "id": 2,
+            "name": "Pchelkin",
+            "surname": "Uvazayu",
+            "photo_url": "URLKA",
+            "balance": "200"
+        }
+    ], 
+    "products" :[
+        {
+            "name": "IPhone",
+            "cost": "3000$",
+            "description": "Ny Apple Silicon"
         }
     ]
 }
