@@ -13,6 +13,13 @@
             "surname": "Uvazayu",
             "photo_url": "URLKA",
             "balance": "200"
+        },
+        {
+            "id": 2,
+            "name": "Igor",
+            "surname": "Neznayka",
+            "photo_url": "URLKA",
+            "balance": "200"
         }
     ], 
     "products" :[
